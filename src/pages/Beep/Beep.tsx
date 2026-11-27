@@ -1,5 +1,6 @@
 import { getQuestions } from "@/api";
 import { LanguageSwitcher, LoadingQuery, ThemeToggle } from "@/components";
+import { useLocalizedText } from "@/hooks";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
@@ -23,6 +24,7 @@ export function BeepPage() {
 }
 
 function Question() {
+  const localize = useLocalizedText();
   const {
     data: questions,
     isLoading,
@@ -45,8 +47,25 @@ function Question() {
     <div>
       {questions?.map((question) => (
         <div key={question.id}>
-          <h2>{question.question}</h2>
-          <p>{question.correctOptionId}</p>
+          <h2>{localize(question.question)}</h2>
+          <p>{question.difficulty}</p>
+          <p>{question.categoryId}</p>
+          <div style={{ display: "flex", alignItems: "center", gap: "4px" }}>
+            {question.options?.map((option) => (
+              <p
+                key={option.id}
+                style={{
+                  border:
+                    question.correctOptionId === option.id
+                      ? "1px solid green"
+                      : "1px solid black",
+                  padding: "4px",
+                }}
+              >
+                {localize(option.text)}
+              </p>
+            ))}
+          </div>{" "}
         </div>
       ))}
     </div>
