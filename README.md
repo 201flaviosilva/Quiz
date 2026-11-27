@@ -58,14 +58,21 @@ npm run start:dev
 
 ## 📜 Available Scripts
 
-| Command                 | Description                         |
-| ----------------------- | ----------------------------------- |
-| `npm start`             | Start the app and mock API          |
-| `npm run start:dev`     | Same as start but opens the browser |
-| `npm run build`         | Build for production                |
-| `npm run lint`          | Check code quality                  |
-| `npm run format`        | Format code with Prettier           |
-| `npm run typecheck`     | Check TypeScript types              |
-| `npm run test:run`      | Run tests once                      |
-| `npm run test:coverage` | Generate test coverage              |
-
+| Command                 | Description                                                    |
+| ----------------------- | -------------------------------------------------------------- |
+| `npm start`             | Start the app (opens the browser) and the mock API             |
+| `npm run start:dev`     | Start the app and the mock API without opening the browser     |
+| `npm run start:app`     | Start only the Vite dev server and open the browser            |
+| `npm run dev`           | Start only the Vite dev server                                 |
+| `npm run server`        | Start only the mock API (JSON Server on port 3123, watch mode) |
+| `npm run build`         | Type-check and build for production                            |
+| `npm run preview`       | Preview the production build locally                           |
+| `npm run lint`          | Check code quality with ESLint                                 |
+| `npm run lint:fix`      | Fix ESLint issues automatically                                |
+| `npm run format`        | Format code with Prettier                                      |
+| `npm run format:check`  | Check code formatting with Prettier                            |
+| `npm run typecheck`     | Check TypeScript types                                         |
+| `npm test`              | Run tests in watch mode                                        |
+| `npm run test:run`      | Run tests once                                                 |
+| `npm run test:ui`       | Run tests with the Vitest UI                                   |
+| `npm run test:coverage` | Generate test coverage                                         |
