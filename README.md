@@ -45,6 +45,7 @@ Open a terminal and run:
 git clone https://github.com/201flaviosilva/Quiz.git # Clone the repository
 cd Quiz # Change folder
 npm install # Install dependencies
+cp .env.example .env # Create the local environment file (optional, defaults to the local mock API)
 npm start # Start the application and mock API
 ```
 

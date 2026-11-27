@@ -2,19 +2,59 @@
   "categories": [
     {
       "id": "general",
-      "name": "Conhecimentos Gerais"
+      "name": { "pt": "Conhecimentos Gerais", "en": "General Knowledge" }
+    },
+    { "id": "technology", "name": { "pt": "Tecnologia", "en": "Technology" } },
+    { "id": "science", "name": { "pt": "Ciência", "en": "Science" } },
+    { "id": "history", "name": { "pt": "História", "en": "History" } }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz-general",
+      "title": { "pt": "Cultura Geral", "en": "General Knowledge" },
+      "description": {
+        "pt": "Perguntas variadas para testar a tua cultura geral.",
+        "en": "A mix of questions to test your general knowledge."
+      },
+      "categoryId": "general",
+      "difficulty": "easy",
+      "questionIds": ["q1", "q6", "q7", "q8"]
     },
     {
-      "id": "technology",
-      "name": "Tecnologia"
+      "id": "quiz-technology",
+      "title": { "pt": "Fundamentos da Web", "en": "Web Fundamentals" },
+      "description": {
+        "pt": "Conceitos básicos de tecnologia e desenvolvimento web.",
+        "en": "Basic concepts of technology and web development."
+      },
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "questionIds": ["q2", "q3", "q9", "q10"]
     },
     {
-      "id": "science",
-      "name": "Ciência"
+      "id": "quiz-science",
+      "title": { "pt": "Ciência e Espaço", "en": "Science and Space" },
+      "description": {
+        "pt": "Do Sistema Solar à química do dia a dia.",
+        "en": "From the Solar System to everyday chemistry."
+      },
+      "categoryId": "science",
+      "difficulty": "easy",
+      "questionIds": ["q4", "q11", "q12", "q13"]
     },
     {
-      "id": "history",
-      "name": "História"
+      "id": "quiz-history",
+      "title": {
+        "pt": "História de Portugal e do Mundo",
+        "en": "Portuguese and World History"
+      },
+      "description": {
+        "pt": "Datas e figuras que marcaram a história.",
+        "en": "Dates and figures that shaped history."
+      },
+      "categoryId": "history",
+      "difficulty": "medium",
+      "questionIds": ["q5", "q14", "q15", "q16"]
     }
   ],
   "questions": [
@@ -22,49 +62,55 @@
       "id": "q1",
       "categoryId": "general",
       "difficulty": "easy",
-      "question": "Qual é a capital de Portugal?",
+      "question": {
+        "pt": "Qual é a capital de Portugal?",
+        "en": "What is the capital of Portugal?"
+      },
       "correctOptionId": "b",
       "options": [
-        {
-          "id": "a",
-          "text": "Porto"
-        },
-        {
-          "id": "b",
-          "text": "Lisboa"
-        },
-        {
-          "id": "c",
-          "text": "Coimbra"
-        },
-        {
-          "id": "d",
-          "text": "Braga"
-        }
+        { "id": "a", "text": { "pt": "Porto", "en": "Porto" } },
+        { "id": "b", "text": { "pt": "Lisboa", "en": "Lisbon" } },
+        { "id": "c", "text": { "pt": "Coimbra", "en": "Coimbra" } },
+        { "id": "d", "text": { "pt": "Braga", "en": "Braga" } }
       ]
     },
     {
       "id": "q2",
       "categoryId": "technology",
       "difficulty": "easy",
-      "question": "O que significa HTML?",
+      "question": {
+        "pt": "O que significa HTML?",
+        "en": "What does HTML stand for?"
+      },
       "correctOptionId": "a",
       "options": [
         {
           "id": "a",
-          "text": "HyperText Markup Language"
+          "text": {
+            "pt": "HyperText Markup Language",
+            "en": "HyperText Markup Language"
+          }
         },
         {
           "id": "b",
-          "text": "HighText Machine Language"
+          "text": {
+            "pt": "HighText Machine Language",
+            "en": "HighText Machine Language"
+          }
         },
         {
           "id": "c",
-          "text": "HyperTransfer Markup Language"
+          "text": {
+            "pt": "HyperTransfer Markup Language",
+            "en": "HyperTransfer Markup Language"
+          }
         },
         {
           "id": "d",
-          "text": "Home Tool Markup Language"
+          "text": {
+            "pt": "Home Tool Markup Language",
+            "en": "Home Tool Markup Language"
+          }
         }
       ]
     },
@@ -72,100 +118,257 @@
       "id": "q3",
       "categoryId": "technology",
       "difficulty": "medium",
-      "question": "Qual destas tecnologias é uma biblioteca JavaScript para construir interfaces de utilizador?",
+      "question": {
+        "pt": "Qual destas tecnologias é uma biblioteca JavaScript para construir interfaces de utilizador?",
+        "en": "Which of these technologies is a JavaScript library for building user interfaces?"
+      },
       "correctOptionId": "a",
       "options": [
-        {
-          "id": "a",
-          "text": "React"
-        },
-        {
-          "id": "b",
-          "text": "PostgreSQL"
-        },
-        {
-          "id": "c",
-          "text": "Docker"
-        },
-        {
-          "id": "d",
-          "text": "Nginx"
-        }
+        { "id": "a", "text": { "pt": "React", "en": "React" } },
+        { "id": "b", "text": { "pt": "PostgreSQL", "en": "PostgreSQL" } },
+        { "id": "c", "text": { "pt": "Docker", "en": "Docker" } },
+        { "id": "d", "text": { "pt": "Nginx", "en": "Nginx" } }
       ]
     },
     {
       "id": "q4",
       "categoryId": "science",
       "difficulty": "easy",
-      "question": "Qual é o planeta mais próximo do Sol?",
+      "question": {
+        "pt": "Qual é o planeta mais próximo do Sol?",
+        "en": "Which planet is closest to the Sun?"
+      },
       "correctOptionId": "c",
       "options": [
-        {
-          "id": "a",
-          "text": "Vénus"
-        },
-        {
-          "id": "b",
-          "text": "Terra"
-        },
-        {
-          "id": "c",
-          "text": "Mercúrio"
-        },
-        {
-          "id": "d",
-          "text": "Marte"
-        }
+        { "id": "a", "text": { "pt": "Vénus", "en": "Venus" } },
+        { "id": "b", "text": { "pt": "Terra", "en": "Earth" } },
+        { "id": "c", "text": { "pt": "Mercúrio", "en": "Mercury" } },
+        { "id": "d", "text": { "pt": "Marte", "en": "Mars" } }
       ]
     },
     {
       "id": "q5",
       "categoryId": "history",
       "difficulty": "medium",
-      "question": "Em que ano chegou a primeira expedição de Vasco da Gama à Índia?",
+      "question": {
+        "pt": "Em que ano chegou a primeira expedição de Vasco da Gama à Índia?",
+        "en": "In what year did Vasco da Gama's first expedition reach India?"
+      },
       "correctOptionId": "b",
       "options": [
-        {
-          "id": "a",
-          "text": "1492"
-        },
-        {
-          "id": "b",
-          "text": "1498"
-        },
-        {
-          "id": "c",
-          "text": "1500"
-        },
-        {
-          "id": "d",
-          "text": "1510"
-        }
+        { "id": "a", "text": { "pt": "1492", "en": "1492" } },
+        { "id": "b", "text": { "pt": "1498", "en": "1498" } },
+        { "id": "c", "text": { "pt": "1500", "en": "1500" } },
+        { "id": "d", "text": { "pt": "1510", "en": "1510" } }
       ]
     },
     {
       "id": "q6",
       "categoryId": "general",
       "difficulty": "medium",
-      "question": "Quantos lados tem um hexágono?",
+      "question": {
+        "pt": "Quantos lados tem um hexágono?",
+        "en": "How many sides does a hexagon have?"
+      },
       "correctOptionId": "b",
+      "options": [
+        { "id": "a", "text": { "pt": "5", "en": "5" } },
+        { "id": "b", "text": { "pt": "6", "en": "6" } },
+        { "id": "c", "text": { "pt": "7", "en": "7" } },
+        { "id": "d", "text": { "pt": "8", "en": "8" } }
+      ]
+    },
+    {
+      "id": "q7",
+      "categoryId": "general",
+      "difficulty": "easy",
+      "question": {
+        "pt": "Qual é o maior oceano do mundo?",
+        "en": "What is the largest ocean in the world?"
+      },
+      "correctOptionId": "d",
+      "options": [
+        { "id": "a", "text": { "pt": "Atlântico", "en": "Atlantic" } },
+        { "id": "b", "text": { "pt": "Índico", "en": "Indian" } },
+        { "id": "c", "text": { "pt": "Ártico", "en": "Arctic" } },
+        { "id": "d", "text": { "pt": "Pacífico", "en": "Pacific" } }
+      ]
+    },
+    {
+      "id": "q8",
+      "categoryId": "general",
+      "difficulty": "easy",
+      "question": {
+        "pt": "Qual é a língua oficial do Brasil?",
+        "en": "What is the official language of Brazil?"
+      },
+      "correctOptionId": "c",
+      "options": [
+        { "id": "a", "text": { "pt": "Espanhol", "en": "Spanish" } },
+        { "id": "b", "text": { "pt": "Inglês", "en": "English" } },
+        { "id": "c", "text": { "pt": "Português", "en": "Portuguese" } },
+        { "id": "d", "text": { "pt": "Francês", "en": "French" } }
+      ]
+    },
+    {
+      "id": "q9",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": {
+        "pt": "O que significa CSS?",
+        "en": "What does CSS stand for?"
+      },
+      "correctOptionId": "c",
       "options": [
         {
           "id": "a",
-          "text": "5"
+          "text": {
+            "pt": "Computer Style Sheets",
+            "en": "Computer Style Sheets"
+          }
         },
         {
           "id": "b",
-          "text": "6"
+          "text": {
+            "pt": "Creative Style System",
+            "en": "Creative Style System"
+          }
         },
         {
           "id": "c",
-          "text": "7"
+          "text": {
+            "pt": "Cascading Style Sheets",
+            "en": "Cascading Style Sheets"
+          }
         },
         {
           "id": "d",
-          "text": "8"
+          "text": {
+            "pt": "Colorful Style Sheets",
+            "en": "Colorful Style Sheets"
+          }
         }
+      ]
+    },
+    {
+      "id": "q10",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": {
+        "pt": "Qual destas ferramentas é um sistema de controlo de versões?",
+        "en": "Which of these tools is a version control system?"
+      },
+      "correctOptionId": "b",
+      "options": [
+        { "id": "a", "text": { "pt": "Webpack", "en": "Webpack" } },
+        { "id": "b", "text": { "pt": "Git", "en": "Git" } },
+        { "id": "c", "text": { "pt": "Jest", "en": "Jest" } },
+        { "id": "d", "text": { "pt": "Figma", "en": "Figma" } }
+      ]
+    },
+    {
+      "id": "q11",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": {
+        "pt": "Qual é a fórmula química da água?",
+        "en": "What is the chemical formula of water?"
+      },
+      "correctOptionId": "a",
+      "options": [
+        { "id": "a", "text": { "pt": "H2O", "en": "H2O" } },
+        { "id": "b", "text": { "pt": "CO2", "en": "CO2" } },
+        { "id": "c", "text": { "pt": "O2", "en": "O2" } },
+        { "id": "d", "text": { "pt": "NaCl", "en": "NaCl" } }
+      ]
+    },
+    {
+      "id": "q12",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": {
+        "pt": "Qual é o maior planeta do Sistema Solar?",
+        "en": "What is the largest planet in the Solar System?"
+      },
+      "correctOptionId": "c",
+      "options": [
+        { "id": "a", "text": { "pt": "Saturno", "en": "Saturn" } },
+        { "id": "b", "text": { "pt": "Terra", "en": "Earth" } },
+        { "id": "c", "text": { "pt": "Júpiter", "en": "Jupiter" } },
+        { "id": "d", "text": { "pt": "Neptuno", "en": "Neptune" } }
+      ]
+    },
+    {
+      "id": "q13",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": {
+        "pt": "Que gás absorvem as plantas durante a fotossíntese?",
+        "en": "Which gas do plants absorb during photosynthesis?"
+      },
+      "correctOptionId": "b",
+      "options": [
+        { "id": "a", "text": { "pt": "Oxigénio", "en": "Oxygen" } },
+        {
+          "id": "b",
+          "text": { "pt": "Dióxido de carbono", "en": "Carbon dioxide" }
+        },
+        { "id": "c", "text": { "pt": "Azoto", "en": "Nitrogen" } },
+        { "id": "d", "text": { "pt": "Hidrogénio", "en": "Hydrogen" } }
+      ]
+    },
+    {
+      "id": "q14",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": {
+        "pt": "Em que ano foi implantada a República em Portugal?",
+        "en": "In what year was the Republic established in Portugal?"
+      },
+      "correctOptionId": "c",
+      "options": [
+        { "id": "a", "text": { "pt": "1820", "en": "1820" } },
+        { "id": "b", "text": { "pt": "1890", "en": "1890" } },
+        { "id": "c", "text": { "pt": "1910", "en": "1910" } },
+        { "id": "d", "text": { "pt": "1926", "en": "1926" } }
+      ]
+    },
+    {
+      "id": "q15",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": {
+        "pt": "Quem foi o primeiro rei de Portugal?",
+        "en": "Who was the first king of Portugal?"
+      },
+      "correctOptionId": "a",
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt": "D. Afonso Henriques",
+            "en": "Afonso I (Afonso Henriques)"
+          }
+        },
+        { "id": "b", "text": { "pt": "D. Dinis", "en": "Denis" } },
+        { "id": "c", "text": { "pt": "D. Sebastião", "en": "Sebastian" } },
+        { "id": "d", "text": { "pt": "D. Manuel I", "en": "Manuel I" } }
+      ]
+    },
+    {
+      "id": "q16",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": {
+        "pt": "Em que ano caiu o Muro de Berlim?",
+        "en": "In what year did the Berlin Wall fall?"
+      },
+      "correctOptionId": "b",
+      "options": [
+        { "id": "a", "text": { "pt": "1985", "en": "1985" } },
+        { "id": "b", "text": { "pt": "1989", "en": "1989" } },
+        { "id": "c", "text": { "pt": "1991", "en": "1991" } },
+        { "id": "d", "text": { "pt": "1993", "en": "1993" } }
       ]
     }
   ]
